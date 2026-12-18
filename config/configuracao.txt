@@ -1,0 +1,16 @@
+﻿# Configurações do Monitor de Atividade
+# Formato: chave = valor. Linhas iniciadas com # são comentários.
+# Este arquivo vai junto com o executável (scripts\empacotar.ps1). Com o programa aberto, salvar o arquivo
+# instalado aplica as mudanças em poucos segundos, sem reiniciar.
+# Nas mensagens, {segundos} e {minutos} são trocados pelo tempo configurado.
+
+# Tempo sem mexer no mouse e no teclado até o alerta de inatividade (em segundos).
+tempo_inatividade_segundos = 900
+titulo_inatividade = Atenção!
+mensagem_inatividade = Mantenha o foco, por favor! Com dificuldade? Apenas comece, sem pensar muito.
+
+# Tempo de uso do navegador (Chrome ou Edge) até o aviso de foco (em minutos). O aviso se repete
+# a cada período; ficar 2 minutos longe do navegador zera a contagem.
+tempo_navegador_minutos = 15
+titulo_navegador = Muito tempo na internet!
+mensagem_navegador = Hora de voltar ao que estava fazendo, foco!
