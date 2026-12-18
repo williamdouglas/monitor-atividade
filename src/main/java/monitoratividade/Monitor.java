@@ -12,6 +12,7 @@ import java.awt.TrayIcon;
  * <ul>
  *   <li>inatividade além do limite configurado mostra o aviso e repete o alarme até haver atividade;</li>
  *   <li>durante reunião do Teams ou com o computador bloqueado não há aviso de inatividade;</li>
+ *   <li>durante reunião do Teams o tempo no navegador não é contado (ex.: ao apresentar um site);</li>
  *   <li>cada período configurado de uso ativo do navegador mostra o aviso de foco;</li>
  *   <li>mudanças no arquivo de configuração são aplicadas sem reiniciar.</li>
  * </ul>
@@ -82,7 +83,8 @@ final class Monitor {
 
         registrarFoco(emFoco, bloqueado, inativo, emReuniao, agora);
 
-        if (navegador.atualizar(emFoco, !inativo, agora)) {
+        // Navegador usado durante reunião do Teams (ex.: apresentando um site) é trabalho da reunião: não conta.
+        if (navegador.atualizar(emFoco, !inativo && !emReuniao, agora)) {
             avisoNavegador.mostrar();
             Alarme.tocar();
         }

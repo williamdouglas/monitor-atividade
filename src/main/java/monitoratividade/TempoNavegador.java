@@ -38,7 +38,7 @@ final class TempoNavegador {
      * Soma o tempo desde a chamada anterior se o navegador estiver em foco e em uso.
      *
      * @param emFoco programa em foco, ou null se desconhecido
-     * @param ativo  false se o usuário estiver inativo (tempo parado no navegador não conta)
+     * @param ativo  false quando o tempo não deve contar: usuário inativo ou em reunião do Teams
      * @param agora  momento atual em milissegundos
      * @return true quando é hora de avisar
      */

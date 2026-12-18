@@ -5,7 +5,7 @@ Programa para Windows, em Java puro (JDK 21, sem dependências), que:
 - mostra uma janela de alerta e toca um alarme quando o **mouse e o teclado** ficam parados além do limite;
 - registra em CSV **quanto tempo cada programa ficou em foco**;
 - avisa a cada **30 minutos de navegador** (Chrome ou Edge): "Hora de voltar ao que estava fazendo, foco!";
-- **não avisa** inatividade durante chamadas ou reuniões do **Teams** (microfone em uso pelo Teams);
+- **não avisa** inatividade durante chamadas ou reuniões do **Teams** (microfone em uso pelo Teams), e nelas o tempo no navegador **não conta** (ex.: ao apresentar um site);
 - **não avisa** com o **computador bloqueado**, apenas registra o tempo como `(computador bloqueado)`.
 
 Fica na área de notificação (perto do relógio). Clique com o botão direito no ícone para ver o resumo do dia, abrir a pasta de registros ou sair.
